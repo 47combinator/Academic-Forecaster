@@ -6,8 +6,6 @@ __pycache__/
 env/
 venv/
 ENV/
-*.pkl
 plots/
-.streamlit/
 results/
 prediction_results.csv
